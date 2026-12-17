@@ -1,5 +1,5 @@
 {
- "key": "17b48552",
+ "key": "dad26e52",
  "stars": 4,
  "contributions": 137,
  "repos": 27,
@@ -128,15 +128,19 @@
    {
     "c": 0,
     "day": 16,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 17,
     "today": true
    },
-   null,
    null,
    null
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 0,
   "longest": 4
  },
  "pins": [

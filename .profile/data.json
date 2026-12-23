@@ -1,8 +1,8 @@
 {
- "key": "76bf7f0c",
+ "key": "abf6d719",
  "stars": 4,
- "contributions": 138,
- "repos": 27,
+ "contributions": 140,
+ "repos": 28,
  "followers": 0,
  "languages": [
   [
@@ -126,7 +126,7 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 2,
     "day": 23,
     "today": true
    },
@@ -136,7 +136,7 @@
   ]
  ],
  "streak": {
-  "current": 0,
+  "current": 1,
   "longest": 4
  },
  "pins": [
@@ -239,6 +239,15 @@
    "fork": false,
    "stars": 1,
    "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "OneiOS",
+   "url": "https://github.com/mistersliva/OneiOS",
+   "text": "Run iOS 27 alongside One UI on a temp root Samsung Devices with OneOS-style switching—powered by a custom iKernel runtime giving the iOS guest native hardware access, near-native speeds, and proper CPU/GPU acceleration.",
+   "fork": true,
+   "stars": 0,
+   "language": "Rust",
    "topics": []
   },
   {

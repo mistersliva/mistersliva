@@ -1,6 +1,6 @@
 {
- "key": "53f28b40",
- "stars": 5,
+ "key": "2cfb5ed0",
+ "stars": 6,
  "contributions": 159,
  "repos": 29,
  "followers": 0,
@@ -205,20 +205,20 @@
  ],
  "all": [
   {
-   "name": "Source-SDK-2013-sFusionUI",
-   "url": "https://github.com/mistersliva/Source-SDK-2013-sFusionUI",
-   "text": "Openmod ported to singleplayer sdk. added more html dialogs, to fully recreate PanoramaUI. (also Lua integration)",
-   "fork": true,
+   "name": "OneWin10",
+   "url": "https://github.com/mistersliva/OneWin10",
+   "text": "OneWin10: Dedicated OneOS port of Windows 10 Mobile (ARM64) with real userspace takeover, 120 Hz, Vulkan GPU & Back to One UI",
+   "fork": false,
    "stars": 2,
    "language": "C++",
    "topics": []
   },
   {
-   "name": "OneWin10",
-   "url": "https://github.com/mistersliva/OneWin10",
-   "text": "OneWin10: Dedicated OneOS port of Windows 10 Mobile (ARM64) with real userspace takeover, 120 Hz, Vulkan GPU & Back to One UI",
-   "fork": false,
-   "stars": 1,
+   "name": "Source-SDK-2013-sFusionUI",
+   "url": "https://github.com/mistersliva/Source-SDK-2013-sFusionUI",
+   "text": "Openmod ported to singleplayer sdk. added more html dialogs, to fully recreate PanoramaUI. (also Lua integration)",
+   "fork": true,
+   "stars": 2,
    "language": "C++",
    "topics": []
   },
